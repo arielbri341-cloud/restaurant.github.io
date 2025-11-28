@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Restaurant – Déjeuner & Dîner</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #f7f7f7;
+        }
+
+        /* HEADER */
+        header {
+            background: url('https://images.unsplash.com/photo-1551782450-17144efb9c50?auto=format&fit=crop&w=1200&q=60') center/cover no-repeat;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.55);
+        }
+
+        header .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        .btn {
+            background: #e63946;
+            padding: 14px 28px;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            display: inline-block;
+            margin-top: 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #d62828;
+        }
+
+        /* SECTION TITLES */
+        h2.section-title {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #333;
+        }
+
+        /* MENU SECTION */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .menu-item {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .menu-item img {
+            width: 100%;
+            border-radius: 12px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .menu-item h3 {
+            margin: 15px 0 5px;
+        }
+
+        .menu-item p {
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+            line-height: 1.7;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #1d3557;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header>
+        <div class="content">
+            <h1>Mini Restaurant</h1>
+            <p>Déjeuners savoureux • Dîners délicieux • Ambiance chaleureuse</p>
+            <a href="#menu" class="btn">Voir le Menu</a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <h2 class="section-title">À Propos</h2>
+    <div class="about">
+        <p>
+            Bienvenue dans notre mini restaurant ! Nous proposons chaque jour des plats faits maison,
+            préparés avec des ingrédients frais et locaux. Que ce soit pour un déjeuner rapide ou un
+            dîner chaleureux, notre équipe vous garantit une expérience culinaire exceptionnelle.
+        </p>
+    </div>
+
+    <!-- MENU -->
+    <h2 class="section-title" id="menu">Notre Menu</h2>
+    <div class="menu">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1606756790138-2152716ad69d?auto=format&fit=crop&w=800&q=60">
+            <h3>Déjeuner Express</h3>
+            <p>Riz, poulet braisé, légumes — 2 500 CFA</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60">
+            <h3>Déjeuner Gourmand</h3>
+            <p>Poisson grillé, attiéké, salade — 3 500 CFA</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1621996346565-ac566d7a5d86?auto=format&fit=crop&w=800&q=60">
+            <h3>Dîner Spécial</h3>
+            <p>Pâtes fraîches, sauce tomate & viande — 4 000 CFA</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1551698618-1b55a5d65183?auto=format&fit=crop&w=800&q=60">
+            <h3>Dîner Chef</h3>
+            <p>Boeuf sauté, légumes grillés — 5 000 CFA</p>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact" id="contact">
+        <h2>Contact & Localisation</h2>
+        <p>📍 Cocody – Abidjan, Côte d'Ivoire</p>
+        <p>📞 07 00 00 00 00</p>
+        <p>⏱ Ouvert de 11h à 23h</p>
+    </div>
+
+    <footer>
+        &copy; 2025 Mini Restaurant – Tous droits réservés.
+    </footer>
+
+</body>
+</html>
